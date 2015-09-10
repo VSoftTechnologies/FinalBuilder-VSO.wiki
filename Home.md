@@ -12,4 +12,4 @@
 
 [Visual Studio Online (VSO) FinalBuilder Agent Azure VM]
 
-[Task UI](https://github.com/VSoft/FinalBuilderTFS/blob/master/docs/TaskUI.md)
+[Task UI](https://github.com/VSoftTechnologies/FinalBuilderTFS/blob/master/docs/TaskUI.md)
